@@ -10,9 +10,9 @@ I am an anthropologist studying how belief, practice, and identity interact with
 
 I do this with a combination of qualitative and quantitative methods, primary among which is social network analysis. My work is informed by signaling theory and the wider scholarship of human behavioral ecology. I am interested in the dynamics of social networks, especially relative to the factors that influence cooperation, competition, trust, and prestige. More generally, I am interested in investigating questions regarding: the role of religion in society, the interaction between costly signaling and cooperation, gender differences in prestige and social status, and the dynamics of punishment.
 
-I am the co-director of the [ENDOW project](https://endowproject.github.io/), a collaborative network of social scientists undertaking cross-cultural comparative work. Right now, our main focus is a project investigating the dynamics of social networks and wealth inequality in small communities around the world, funded by the US National Science Foundation.
+I am the co-director of the [ENDOW project](https://endowproject.github.io/), a collaborative network of social scientists undertaking cross-cultural comparative work. Right now, our main focus is a project investigating the dynamics of social networks and wealth inequality in small communities around the world, funded by the US NSF and UKRI.
 
-I also lead the new [Rep²SI](https://rep2si.github.io/) project, funded by a Research Leadership Award from the [Leverhulme Trust](https://www.leverhulme.ac.uk/). 
+I also lead the [Rep²SI](https://rep2si.github.io/) project, funded by a Research Leadership Award from the [Leverhulme Trust](https://www.leverhulme.ac.uk/). 
 
 I am currently an associate professor in the [Department of Methodology](https://www.lse.ac.uk/methodology) at the [London School of Economics & Political Science](https://www.lse.ac.uk/). Prior to that, I was an Omidyar Fellow at the [Santa Fe Institute](https://www.santafe.edu/) (and am now a member of the [external faculty](https://www.santafe.edu/people/profile/eleanor-power)). My PhD is from [Stanford University](https://anthropology.stanford.edu/), MSc from [University College London](https://www.ucl.ac.uk/anthropology/), and BA from [Brown University](https://www.brown.edu/). See more at my [departmental website](http://www.lse.ac.uk/Methodology/People/Academic-Staff/Eleanor-Power/Eleanor-Power).
 
@@ -25,6 +25,14 @@ vis.edges <- read.csv("edges.csv", header = TRUE)
 require(visNetwork)
 visNetwork(vis.nodes, vis.edges)
 ```
+
+#### In Progress
+
+* 2026\. **Eleanor A. Power**, Monique Borgerhoff Mulder, Samuel Bowles, Matthew O. Jackson, Jeremy Koster, Daniel Redhead, Thomas Rutter, Sahana Subramanyam, Justin Weltz, Nurul Alam, Sarah Alami, Alexandra Alvergne, Curtis Atkisson, Michele Barnes, Bret Beheim, Christine M. Beitl, Madeline Brown, Mark Caudell, Wendy Chávez-Páez, Komal Chauhan, Joshua Cinner, Siobhán Cully, Augusto Dalla Ragione, Angelina L. DeMarco, Ivan Deschenaux, Federico Fernandez, Juan Pablo Ferreiro, Drew Gerkey, Matthew Gervais, Christopher Golden, Gianluca Grimalda, Werner Hertzog, Paul L. Hooper, Karen Kramer, Geoff Kushnick, Banrida Langstieh, Rodrigo Lazo, Sheina Lew-Levy, Shane Macfarlan, Emmanuel Maliti, Karl J. Mertens, Madalena Monteban, Rafael Morais Chiaravalloti, Daniel Murphy, Kathryn Oths, Alejandro Pérez Velilla, Emily Post, Sean Prall, Cody Ross, Anirudh Sankar, Brooke Scelza, Michael Schnegg, Edmond Seabright, Mary K. Shenk, Kathrine E. Starkweather, Chun-Yi Sum, Bram Tucker, Bapu Vaitla, Vivek Venkataraman, and John P. Ziker. [Social Network Structure, Wealth, and Wealth Inequality Across Cultures](https://arxiv.org/abs/2608.25488). *arXiv*.
+
+* 2025\. Daniel Redhead, Ben Kawam, Jean-Gabriel Young, Dan Franks, Connor S. Philson, Marijtje van Duijn, Jordan Hart, Mary Brooke McElreath, Richard McElreath, **Eleanor A. Power**, Cody Ross, Sebastian Sosa, Christian Steglich, Michael Weiss, and Lauren J. N. Brent. [Five misunderstandings in animal social network analysis](https://ecoevorxiv.org/repository/view/9817/). *EcoEvoRxiv*. 
+
+#### Published
 
 * 2025\. Martina Contisciani, Marius Hobbhahn, **Eleanor A. Power**, Philipp Hennig, and Caterina De Bacco. [Flexible inference in heterogeneous and attributed multilayer networks](https://academic.oup.com/pnasnexus/article/4/1/pgaf005/7950749). *PNAS Nexus*, 4(1), pgaf005. 
 
@@ -88,11 +96,13 @@ visNetwork(vis.nodes, vis.edges)
 
 * 2013\. Douglas J. McCauley, **Eleanor A. Power**, Douglas W. Bird, Alex McInturff, Robert B. Dunbar, William H. Durham, Fiorenza Micheli, \& Hillary S. Young. [Conservation at the Edges of the World](https://www.sciencedirect.com/science/article/pii/S0006320713001766). *Biological Conservation*. 165:139-145.
 
-* 2005\. Robert J. Losey and **Eleanor A. Power**. Shellfish Remains from the Par-Tee Site (35-CLT-20), Seaside, Oregon: Making Sense of a Biased Sample. *Journal of Northwest Anthropology*. 39(1):1-20.
+* 2005\. Robert J. Losey and **Eleanor A. Power**. [Shellfish Remains from the Par-Tee Site (35-CLT-20), Seaside, Oregon: Making Sense of a Biased Sample](https://www.northwestanthropology.com/volumes-31-through-40). *Journal of Northwest Anthropology*. 39(1):1-20.
 
 ---------------------
 
 ### Grants
+
+* 2025 - 2028. A Cross-Cultural Study of Variability in Economic Prosperity using Machine-Learning and Statistical Analysis. US NSF Grant Nos. [2448790](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2448790&HistoricalAwards=false) and [2448791](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2448791&HistoricalAwards=false); UKRI3351. Funded by a [UKRI-SBE lead agency opportunity](https://www.nsf.gov/funding/opportunities/sbe-ukri-sbe-ukri-lead-agency-opportunity/505916/pd22-189y),  (with John Ziker, Monique Borgerhoff Mulder, Samuel Bowles, Matthew Jackson, Fiona Steele & Daniel Redhead)
 
 * 2023 - 2027. 'Reputational poverty traps' and the reproduction of social inequality in South Asia and the world. Funded by a [Leverhulme Research Leadership Award](https://www.leverhulme.ac.uk/research-leadership-awards). 
 * 2022 - 2025. [Economic Networks and the Dynamics of Wealth Inequality: A Longitudinal Cross-Cultural Investigation](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2218861&HistoricalAwards=false). ([Part 1](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2218861&HistoricalAwards=false), [Part 2](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2218860&HistoricalAwards=false)).
@@ -109,7 +119,11 @@ Funded by the US National Science Foundation Human Networks and Data Science pro
 
 Researchers interested in getting access to the data used in the papers listed below should email me!
 
-* Code to [calculate affinal relatedness](https://github.com/eapower/affinal_relatedness). 
+* Code to [calculate affinal relatedness](https://github.com/eapower/affinal_relatedness)
+
+* Code for [fuzzy search across individuals](https://github.com/rep2si/here-comes-the-fuzz)
+
+* Code to [generate name generator questions for a Kobo survey form](https://github.com/rep2si/genngen)
 
 * Code repository for [When Does Reputation Lie?](https://github.com/eapower/when-does-reputation-lie)
 
@@ -137,15 +151,6 @@ Researchers interested in getting access to the data used in the papers listed b
 
   - How does reputation change over time? Using data on reputational nominations separated by 4 years.
 
----------------------
-
-### Current Teaching
-
-* MY401. [Research Design for Studies in Digital Innovation](https://www.lse.ac.uk/resources/calendar/courseGuides/MY/2022_MY401.htm)
-
-* MY410. [Fundamentals of Research Design for International Development](https://www.lse.ac.uk/resources/calendar/courseGuides/MY/2022_MY410.htm)
-
-* MY361/461/561. [Social Network Analysis](http://www.lse.ac.uk/resources/calendar/courseGuides/MY/2022_MY461.htm)
 
 ---------------------
 
@@ -158,9 +163,7 @@ London, WC2A 2AE
 
 e.a.power [at] lse.ac.uk
 
-[Mastodon](https://sciences.social/@epower)
-
-[Twitter](https://twitter.com/eleanorapower)
+[BlueSky](https://bsky.app/profile/eapower.bsky.social)
 
 [Google Scholar](https://scholar.google.com/citations?user=1eWtkAQAAAAJ&hl=en&oi=ao)
 
